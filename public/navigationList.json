@@ -1,0 +1,78 @@
+[
+  {
+    "generatePath": [
+      "report-taf/incident",
+      "report-caf/incident",
+      "report-session/incident"
+    ],
+    "icon": "IconDashboard",
+    "title": "analytics",
+    "multi": true,
+    "role": ["incident-taf", "incident-caf", "incident-session"]
+  },
+  {
+    "generatePath": "transaction/all",
+    "icon": "IconTransaction",
+    "title": "transactions",
+    "role": ["superuser", "system-adminsuperuser", "transaction-analyst"]
+  },
+  {
+    "generatePath": "session/all",
+    "icon": "IconSession",
+    "title": "session",
+    "role": ["superuser", "system-adminsuperuser", "session-analyst"]
+  },
+  {
+    "generatePath": "credit/all",
+    "icon": "IconCredit",
+    "title": "credit",
+    "role": ["superuser", "system-adminsuperuser", "credit-analyst"]
+  },
+  {
+    "generatePath": "customer/crm/person",
+    "icon": "IconKYC",
+    "title": "users",
+    "role": ["superuser", "system-adminsuperuser"]
+  },
+  {
+    "generatePath": [
+      "incident-taf/inside/all",
+      "incident-caf/inside/all",
+      "incident-session/inside/all"
+    ],
+    "icon": "IconIncident",
+    "title": "incidents",
+    "role": ["incident-taf", "incident-caf", "incident-session"],
+    "multi": true
+  },
+  {
+    "generatePath": ["list-taf/gray", "list-caf/gray", "list-session/gray"],
+    "icon": "IconList",
+    "title": "lists",
+    "role": ["list-taf", "list-caf", "list-session"],
+    "multi": true
+  },
+  {
+    "generatePath": [
+      "case-taf/basic/list",
+      "case-caf/basic/list",
+      "case-session/basic/list"
+    ],
+    "icon": "IconRule",
+    "title": "rules",
+    "role": ["case-taf", "case-caf", "case-session"],
+    "multi": true
+  },
+  {
+    "generatePath": "logs",
+    "icon": "IconLogs",
+    "title": "logs",
+    "role": "view-logs"
+  },
+  {
+    "generatePath": "setting/users",
+    "icon": "IconAdminPanel",
+    "title": "settings",
+    "role": ["system-adminsuperuser", "superuser"]
+  }
+]
